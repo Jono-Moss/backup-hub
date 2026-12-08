@@ -4,9 +4,9 @@
 # Build Script
 #
 # Examples:
-#   ./build.sh 3.0.6 myfin/backup-hub
-#   ./build.sh 3.0.6 myfin/backup-hub --push
-#   ./build.sh 3.0.6 myfin/backup-hub --push --log build.log
+#   ./build.sh 3.0.6 byteswop/backup-hub
+#   ./build.sh 3.0.6 byteswop/backup-hub --push
+#   ./build.sh 3.0.6 byteswop/backup-hub --push --log build.log
 # -----------------------------------------------------------------------------
 
 if [ -z "$1" ] || [ -z "$2" ]; then

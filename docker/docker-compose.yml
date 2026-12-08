@@ -1,6 +1,6 @@
 services:
   backup-hub:
-    image: myfin/backup-hub:latest
+    image: backup-hub/backup-hub:latest
     container_name: backup-hub
     restart: always
     ports:
