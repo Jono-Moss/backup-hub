@@ -1,6 +1,6 @@
 services:
   backup-hub:
-    image: backup-hub/backup-hub:latest
+    image: byteswop/backup-hub:latest
     container_name: backup-hub
     restart: always
     ports:
