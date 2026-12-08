@@ -177,7 +177,7 @@ For reference, here's the shape of it — Backup Hub itself, plus a MySQL contai
 ```yaml
 services:
   backup-hub:
-    image: myfin/backup-hub:latest
+    image: byteswop/backup-hub:latest
     container_name: backup-hub
     restart: always
     ports:
@@ -267,11 +267,11 @@ A few things worth knowing about this setup:
 
 ### Building the image yourself
 
-If you'd rather build locally instead of pulling `myfin/backup-hub:latest`, use the provided script from the repo root:
+If you'd rather build locally instead of pulling `byteswop/backup-hub:latest`, use the provided script from the repo root:
 
 ```bash
-./docker/build.sh 1.0.0 myfin/backup-hub          # builds locally
-./docker/build.sh 1.0.0 myfin/backup-hub --push    # builds & pushes (multi-arch)
+./docker/build.sh 1.0.0 byteswop/backup-hub          # builds locally
+./docker/build.sh 1.0.0 byteswop/backup-hub --push    # builds & pushes (multi-arch)
 ```
 
 It builds from `docker/dockerfile` with the repo root as build context, so run it from the repo root as shown above. Each build gets its own deployment ID (version + build number), so after an upgrade, browser tabs still open on the old version reload themselves instead of erroring.
